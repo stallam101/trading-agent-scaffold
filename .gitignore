@@ -1,0 +1,18 @@
+# Secrets / credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Auto-generated trade logs and market notes — contain real position data
+# These are created by the agent at runtime; do not commit
+brain/trades/*.md
+brain/market/*.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
